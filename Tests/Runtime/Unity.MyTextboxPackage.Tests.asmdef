@@ -1,0 +1,7 @@
+{
+  "name": "Unity.MyTextboxPackage.Tests",
+  "references": ["Unity.MyTextboxPackage"],
+  "optionalUnityReferences": [],
+  "autoReferenced": false,
+  "testAssemblies": true
+}

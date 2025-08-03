@@ -1,0 +1,7 @@
+{
+  "name": "Unity.MyTextboxPackage.Editor",
+  "references": [],
+  "optionalUnityReferences": [],
+  "includePlatforms": ["Editor"],
+  "autoReferenced": true
+}

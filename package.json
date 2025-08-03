@@ -1,0 +1,13 @@
+{
+  "name": "com.safiurrehmann.mytextboxpackage",
+  "version": "1.0.0",
+  "displayName": "My unityasset generator Package",
+  "description": "A simple Unity Editor textbox window.",
+  "unity": "6000.0",
+  "author": {
+    "name": "Safiurrehmann",
+    "email": "m.safiurrehmann@gmail.com",
+    "url": "https://github.com/safiurrehmann"
+  },
+  "type": "module"
+}

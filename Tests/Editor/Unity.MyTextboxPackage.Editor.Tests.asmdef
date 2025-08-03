@@ -1,0 +1,8 @@
+{
+  "name": "Unity.MyTextboxPackage.Editor.Tests",
+  "references": ["Unity.MyTextboxPackage.Editor"],
+  "includePlatforms": ["Editor"],
+  "optionalUnityReferences": [],
+  "autoReferenced": false,
+  "testAssemblies": true
+}
